@@ -1021,6 +1021,7 @@ function e2eOvladani() {
     else if (prikaz === 'probuzeni') poProbuzeni();
     else if (prikaz === 'novaVerze') obnovSkryte('test');
     else if (prikaz === 'ukonci') ukonci();
+    else if (prikaz === 'zpet') stav.okno.emit('app-command', {}, 'browser-backward'); // the mouse's back button on Windows
     e2e('prikaz', { prikaz, arg: arg || null });
   });
 }

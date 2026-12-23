@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.0.2 — 2026-12-23
+
+Maintenance release. Nothing changes in how the app behaves.
+
+- Newer Electron (44.13.3, was 44.7.2): two months of Chromium security fixes.
+- Newer update library (electron-updater 6.8.11) with fixes for downloading only the changed
+  parts of an update. The update to 1.0.2 itself still downloads the whole installer.
+- The installer carries the MIT licence the app has had since November.
+- Checked against killBottleneck 1.18.
+
 ## 1.0.1 — 2026-10-15
 
 Security and reliability fixes.

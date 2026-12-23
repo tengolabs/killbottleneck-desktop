@@ -1,7 +1,7 @@
 {
   "name": "killbottleneck-desktop",
   "productName": "killBottleneck",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "killBottleneck for Windows — your organization's killBottleneck in its own window, with Windows notifications.",
   "author": "Tengo s.r.o. <info@killbottleneck.com>",
   "homepage": "https://killbottleneck.com",
@@ -16,11 +16,11 @@
     "ikony": "python3 scripts/ikony.py"
   },
   "dependencies": {
-    "electron-updater": "6.8.9"
+    "electron-updater": "6.8.11"
   },
   "devDependencies": {
-    "electron": "44.7.2",
-    "electron-builder": "26.15.3"
+    "electron": "44.13.3",
+    "electron-builder": "26.18.0"
   },
   "build": {
     "appId": "com.killbottleneck.app",
